@@ -7,3 +7,12 @@ __pycache__/
 /.agents/
 /.codex/
 /.aws/
+/openpi_checkpoints/
+/openpi_ready/
+/sim_datasets/
+/旧/
+__pycache__/
+/.vscode/
+/.agents/
+/.codex/
+/.aws/
